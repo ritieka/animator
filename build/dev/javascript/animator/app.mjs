@@ -160,7 +160,7 @@ const shape_min = "0";
  * Your app's public address, once you've deployed it in Problem 13, such as
  * "https://your-username.github.io/animator/".
  */
-export const public_url = "";
+export const public_url = "https://ritieka.github.io/animator/";
 
 /**
  * Set to True if you would like your app's URL included in the course gallery.
@@ -915,10 +915,10 @@ export function main() {
       "Pattern match failed, no pattern matched the value.",
       {
         value: $,
-        start: 15609,
-        end: 15658,
-        pattern_start: 15620,
-        pattern_end: 15625
+        start: 15644,
+        end: 15693,
+        pattern_start: 15655,
+        pattern_end: 15660
       }
     )
   }
